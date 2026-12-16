@@ -1,0 +1,74 @@
+# ENSO and the Southwest Monsoon in Maharashtra
+
+How strongly do El Nino and La Nina affect monsoon rainfall and crop yields across Maharashtra, and how much of that can be forecast in advance?
+
+The project is a sequence of Jupyter notebooks, from data preparation to modelling and evaluation, with experiments tracked in MLflow.
+
+## Headline results
+
+Details are in [reports/final_report.md](reports/final_report.md).
+
+- In El Nino years, Vidarbha and Madhya Maharashtra had a deficient monsoon 40% of the time (6 of 15 years). Samples are small and confidence intervals wide.
+- Marathwada rainfall correlates at r = -0.45 with *concurrent* (Jul-Sep) ENSO, but at r = +0.06 with the ENSO state known on 31 May.
+- Pre-season rainfall skill over climatology is small.
+- For 2026, Marathwada's rainfall was about 42% below the training mean. No pre-season model predicted a deficit of that size.
+- District yield skill is weak and uncertain on the available record.
+
+## Notebooks
+
+| # | Notebook | Stage |
+|---|---|---|
+| 00 | [Setup and utilities](notebooks/00_setup_and_utils.ipynb) | Shared config, helpers, MLflow |
+| 01 | [Data acquisition](notebooks/01_data_acquisition.ipynb) | Download inputs |
+| 02 | [Data cleaning](notebooks/02_data_cleaning.ipynb) | Parse, grid to subdivision, quality checks |
+| 03 | [Exploratory analysis](notebooks/03_exploratory_analysis.ipynb) | ENSO-rainfall relationships |
+| 04 | [Feature engineering](notebooks/04_feature_engineering.ipynb) | Features known by 31 May, leakage test |
+| 05 | [Statistical models](notebooks/05_baseline_statistical_models.ipynb) | Climatology, OLS, ridge, elastic net, logistic |
+| 06 | [Machine learning](notebooks/06_machine_learning_models.ipynb) | RF, GBM, LightGBM, XGBoost, SHAP |
+| 07 | [Crop yield](notebooks/07_crop_yield_models.ipynb) | District yield models at three forecast dates |
+| 08 | [Evaluation](notebooks/08_model_evaluation.ipynb) | Skill, confidence intervals, permutation tests |
+| 09 | [2026 case study](notebooks/09_case_study_2026.ipynb) | Held-out year against observations |
+| 10 | [Final reporting](notebooks/10_final_reporting.ipynb) | Generates `reports/final_report.md` |
+| 11 | [Predictability experiments](notebooks/11_predictability_experiments.ipynb) | Ocean information, forecast date, spatial scale |
+
+## Structure
+
+```text
+├── notebooks/          all project code, 00-11
+├── config/             regions, features, model settings
+├── data/               inputs and intermediate files (not committed)
+├── models/             model selection record
+├── reports/            final report, figures, result tables
+├── docs/               methodology
+├── tests/              structural checks (pytest)
+├── run_all.ps1         run every notebook in order
+└── requirements.txt
+```
+
+## Setup
+
+Python 3.10. The notebooks use a Jupyter kernel named `venv310`.
+
+```powershell
+python -m venv C:\venv310
+C:\venv310\Scripts\python.exe -m pip install -r requirements.txt
+C:\venv310\Scripts\python.exe -m ipykernel install --user --name venv310
+```
+
+Data is not included. Copy `config/sources.example.yaml` to `_private/sources.yaml` and fill in the download endpoints, or place already downloaded files in `data/`. Notebooks 07 and 11 also use a district crop statistics file at `data/raw/crops/district_yields.xls`.
+
+## Running
+
+Open the notebooks in VS Code and run them in numerical order, or:
+
+```powershell
+.\run_all.ps1
+```
+
+## Experiment tracking
+
+```powershell
+C:\venv310\Scripts\mlflow.exe ui --backend-store-uri sqlite:///mlflow.db --workers 1
+```
+
+Then open http://127.0.0.1:5000.
