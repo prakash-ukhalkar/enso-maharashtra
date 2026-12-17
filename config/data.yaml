@@ -1,0 +1,9 @@
+years:
+  start: 1951          # first year of daily rainfall
+  end: 2025            # last complete year used for modelling
+case_study_year: 2026  # held out: never used for fitting or model selection
+bbox: {lon_min: 72.0, lon_max: 81.5, lat_min: 15.0, lat_max: 22.5}
+climatology_lpa: {start: 1971, end: 2020}   # period for the descriptive long-period average
+weather:
+  start: 1981
+  parameters: [T2M_MAX, T2M, RH2M, GWETROOT]

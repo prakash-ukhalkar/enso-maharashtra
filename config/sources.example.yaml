@@ -1,0 +1,9 @@
+# Copy to _private/sources.yaml (git-ignored) and fill in the download endpoints.
+oni: ""
+roni: ""
+nino_monthly: ""
+dmi: ""
+rain_yearly: ""
+rain_recent: ""
+weather: ""
+boundaries_api: ""

@@ -1,0 +1,43 @@
+# Meteorological subdivisions -> Maharashtra districts.
+# Keys under each subdivision are canonical names; values are accepted spellings.
+subdivisions:
+  Konkan:
+    Mumbai: [Mumbai]
+    Mumbai Suburban: [Mumbai Suburban]
+    Thane: [Thane]
+    Palghar: [Palghar]
+    Raigad: [Raigad, Raigarh]
+    Ratnagiri: [Ratnagiri]
+    Sindhudurg: [Sindhudurg]
+  Madhya Maharashtra:
+    Nashik: [Nashik]
+    Dhule: [Dhule]
+    Nandurbar: [Nandurbar]
+    Jalgaon: [Jalgaon]
+    Ahilyanagar: [Ahilyanagar, Ahmadnagar, Ahmednagar]
+    Pune: [Pune]
+    Satara: [Satara]
+    Sangli: [Sangli]
+    Solapur: [Solapur]
+    Kolhapur: [Kolhapur]
+  Marathwada:
+    Chhatrapati Sambhajinagar: [Chhatrapati Sambhajinagar, Aurangabad]
+    Jalna: [Jalna]
+    Beed: [Beed, Bid]
+    Latur: [Latur]
+    Dharashiv: [Dharashiv, Osmanabad]
+    Nanded: [Nanded]
+    Parbhani: [Parbhani]
+    Hingoli: [Hingoli]
+  Vidarbha:
+    Buldhana: [Buldhana, Buldana]
+    Akola: [Akola]
+    Washim: [Washim]
+    Amravati: [Amravati]
+    Yavatmal: [Yavatmal]
+    Wardha: [Wardha]
+    Nagpur: [Nagpur]
+    Bhandara: [Bhandara]
+    Gondia: [Gondia, Gondiya]
+    Chandrapur: [Chandrapur]
+    Gadchiroli: [Gadchiroli]

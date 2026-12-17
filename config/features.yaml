@@ -1,0 +1,11 @@
+# Pre-season (31 May) feature set for subdivision rainfall models.
+# Kept deliberately small and chosen on physical grounds: ~75 seasons of data.
+issue_date: "05-31"
+rainfall_features:
+  - oni_mam          # ENSO state in spring
+  - oni_tendency     # MAM minus DJF: is El Nino developing or decaying?
+  - nino_prev_peak   # previous winter's ONI (NDJ)
+  - dmi_am           # IOD, April-May mean
+  - prev_jjas_anom   # last monsoon, % departure from the mean of earlier years
+  - premonsoon_anom  # Mar-May rain, % departure from the mean of earlier years
+deficient_threshold_pct: -20   # "deficient" boundary for a subdivision
