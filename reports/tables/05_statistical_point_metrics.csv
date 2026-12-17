@@ -1,0 +1,17 @@
+subdivision,model,mae,rmse,correlation
+Konkan,climatology,15.71,19.6,
+Konkan,elasticnet,14.35,18.71,0.28
+Konkan,ols_enso_iod,16.38,19.83,0.15
+Konkan,ridge,14.39,18.68,0.29
+Madhya Maharashtra,climatology,21.12,30.47,
+Madhya Maharashtra,elasticnet,20.27,30.05,0.13
+Madhya Maharashtra,ols_enso_iod,20.32,29.93,0.19
+Madhya Maharashtra,ridge,19.41,29.07,0.3
+Marathwada,climatology,18.9,21.93,
+Marathwada,elasticnet,17.15,20.71,0.27
+Marathwada,ols_enso_iod,16.15,20.43,0.34
+Marathwada,ridge,16.59,20.43,0.31
+Vidarbha,climatology,14.08,17.22,
+Vidarbha,elasticnet,13.68,16.93,0.2
+Vidarbha,ols_enso_iod,13.35,17.34,0.26
+Vidarbha,ridge,13.38,17.11,0.19

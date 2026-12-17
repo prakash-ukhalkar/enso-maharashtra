@@ -1,0 +1,17 @@
+subdivision,model,mae,rmse,correlation
+Konkan,gradient_boosting,15.11,19.36,0.26
+Konkan,lightgbm,15.48,19.71,0.22
+Konkan,random_forest,13.98,18.52,0.37
+Konkan,xgboost,14.83,19.0,0.3
+Madhya Maharashtra,gradient_boosting,20.2,30.02,0.23
+Madhya Maharashtra,lightgbm,18.8,29.38,0.28
+Madhya Maharashtra,random_forest,18.25,29.01,0.32
+Madhya Maharashtra,xgboost,18.48,29.2,0.31
+Marathwada,gradient_boosting,16.46,19.81,0.42
+Marathwada,lightgbm,17.04,20.94,0.29
+Marathwada,random_forest,17.0,20.98,0.29
+Marathwada,xgboost,16.82,20.8,0.3
+Vidarbha,gradient_boosting,13.33,16.56,0.33
+Vidarbha,lightgbm,14.45,17.45,0.21
+Vidarbha,random_forest,13.27,16.32,0.37
+Vidarbha,xgboost,13.53,16.5,0.32
