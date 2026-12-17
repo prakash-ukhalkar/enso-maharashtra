@@ -1,0 +1,9 @@
+{
+  "champion": "ridge",
+  "best_point_estimate": "random_forest",
+  "any_model_skilful": true,
+  "test_years": [
+    1991,
+    2025
+  ]
+}
