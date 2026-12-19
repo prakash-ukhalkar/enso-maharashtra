@@ -39,11 +39,16 @@ Details are in [reports/final_report.md](reports/final_report.md).
 | 18 | [Training-length check](notebooks/18_training_length_check.ipynb) | Does a short training record explain the missing gain? |
 | 19 | [Exploratory designs](notebooks/19_exploratory_designs.ipynb) | Two ways of letting forecasts use the long observed record |
 | 20 | [Dry spells and onset](notebooks/20_dry_spells_and_onset.ipynb) | Are within-season risks more foreseeable than the seasonal total? |
+| 21 | [Ridge sensitivity](notebooks/21_ridge_sensitivity.ipynb) | Do the results depend on the penalty or the climatology? |
+| 22 | [Correlation by scale](notebooks/22_correlation_by_scale.ipynb) | Forecast correlation for subdivisions, regions and all India |
+| 23 | [Chance by penalty](notebooks/23_chance_by_penalty.ipynb) | Chance-hotspot comparison at other penalties |
+| 24 | [Nested penalty](notebooks/24_nested_penalty.ipynb) | Penalty chosen from earlier years only |
+| 25 | [Persistence of gains](notebooks/25_persistence_of_gains.ipynb) | Do the leading subdivisions stay ahead? |
 
 ## Structure
 
 ```text
-├── notebooks/          all project code, 00-11
+├── notebooks/          all project code, 00-25
 ├── config/             regions, features, model settings
 ├── data/               inputs and intermediate files (not committed)
 ├── models/             model selection record
@@ -81,3 +86,7 @@ C:\venv310\Scripts\mlflow.exe ui --backend-store-uri sqlite:///mlflow.db --worke
 ```
 
 Then open http://127.0.0.1:5000.
+
+## License
+
+Code is released under the [MIT License](LICENSE).
