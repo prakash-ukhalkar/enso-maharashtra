@@ -1,0 +1,9 @@
+target,information,skill,ci_low,ci_high,p_years,subdivisions_positive,p_shuffle_pooled,best_subdivision,best_skill,p_shuffle_best,p_holm
+total,known_31_may,0.0169,-0.0306,0.0673,0.2521,22,0.002,Naga-Mani-Mizo-Tripura,0.1889,0.0659,1.0
+total,perfect_ocean,0.0221,-0.0389,0.0792,0.234,17,,,,,
+dry_days_jul_aug,known_31_may,0.0151,-0.0542,0.0755,0.3288,19,0.006,Vidarbha,0.2079,0.0439,1.0
+dry_days_jul_aug,perfect_ocean,0.0226,-0.0609,0.0972,0.2979,21,,,,,
+longest_dry_spell,known_31_may,-0.039,-0.0918,0.011,0.9352,12,0.0778,North Interior Karnataka,0.1217,0.2814,1.0
+longest_dry_spell,perfect_ocean,0.0008,-0.0785,0.063,0.4932,20,,,,,
+onset_day,known_31_may,-0.0243,-0.0882,0.0369,0.764,12,0.018,Bihar,0.1777,0.0878,1.0
+onset_day,perfect_ocean,-0.0416,-0.1044,0.0254,0.8878,11,,,,,

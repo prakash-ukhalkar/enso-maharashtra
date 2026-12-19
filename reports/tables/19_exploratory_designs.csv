@@ -1,0 +1,4 @@
+design,pooled_gain,ci_low,ci_high,p_years,subdivisions_improved,skill_vs_climatology,p_holm
+A_perfect_prognosis,-0.0156,-0.0813,0.0434,0.6712,14,0.0017,1.0
+B_rainfall_correction,-0.0397,-0.1096,0.0217,0.8639,12,-0.022,1.0
+perfect_ocean,0.0379,-0.0049,0.0822,0.0539,22,0.0543,
