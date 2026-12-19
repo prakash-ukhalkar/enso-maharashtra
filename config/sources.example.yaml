@@ -7,3 +7,4 @@ rain_yearly: ""
 rain_recent: ""
 weather: ""
 boundaries_api: ""
+subdivision_boundaries: ''
