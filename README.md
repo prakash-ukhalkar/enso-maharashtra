@@ -30,6 +30,11 @@ Details are in [reports/final_report.md](reports/final_report.md).
 | 09 | [2026 case study](notebooks/09_case_study_2026.ipynb) | Held-out year against observations |
 | 10 | [Final reporting](notebooks/10_final_reporting.ipynb) | Generates `reports/final_report.md` |
 | 11 | [Predictability experiments](notebooks/11_predictability_experiments.ipynb) | Ocean information, forecast date, spatial scale |
+| 12 | [Forecast information](notebooks/12_forecast_information.ipynb) | Does a seasonal forecast issued on 1 May recover the ocean-information gain? |
+| 13 | [All-India data](notebooks/13_all_india_data.ipynb) | Seasonal rainfall for the 34 mainland meteorological subdivisions |
+| 14 | [All-India predictability](notebooks/14_all_india_predictability.ipynb) | Is the ocean-information gain specific to Maharashtra? |
+| 15 | [All-India forecasts](notebooks/15_all_india_forecasts.ipynb) | Do real seasonal forecasts add skill across India? |
+| 16 | [Simulation study](notebooks/16_simulation_study.ipynb) | Chance rates, power and winner's curse for subdivision-level skill claims |
 
 ## Structure
 
