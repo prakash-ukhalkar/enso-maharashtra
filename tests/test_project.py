@@ -10,7 +10,7 @@ NOTEBOOKS = sorted((ROOT / "notebooks").glob("*.ipynb"))
 
 
 def test_all_stages_present():
-    assert [p.name[:2] for p in NOTEBOOKS] == [f"{i:02d}" for i in range(12)]
+    assert [p.name[:2] for p in NOTEBOOKS] == [f"{i:02d}" for i in range(17)]
 
 
 @pytest.mark.parametrize("path", NOTEBOOKS, ids=lambda p: p.stem)
