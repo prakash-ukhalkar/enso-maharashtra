@@ -1,0 +1,4 @@
+,real data,Gaussian synthetic null: share as extreme,shuffled-ocean null: share as extreme,shuffled-ocean null: mean
+subdivisions with p<0.05,3.0,0.03,0.02,0.296
+best subdivision gain,0.198,0.006,0.018,0.082
+best subdivision p,0.039,0.17,0.148,0.152

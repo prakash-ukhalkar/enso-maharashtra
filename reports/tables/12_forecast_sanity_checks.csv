@@ -1,0 +1,7 @@
+check,n_years,correlation
+"forecast vs observed Jun-Sep rainfall, Konkan",45,0.22727149203909908
+"forecast vs observed Jun-Sep rainfall, Madhya Maharashtra",45,0.422916720056678
+"forecast vs observed Jun-Sep rainfall, Marathwada",45,0.45702019871185623
+"forecast vs observed Jun-Sep rainfall, Vidarbha",45,0.1733845855693456
+forecast Nino 3.4 (Jul-Sep) vs observed ONI (Jul-Sep),45,0.8332264671634936
+forecast IOD index vs observed IOD index (Jun-Sep),45,0.6463654451822521

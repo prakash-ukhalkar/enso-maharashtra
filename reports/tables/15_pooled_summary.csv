@@ -1,0 +1,5 @@
+information,pooled_gain_share,ci_low,ci_high,p_signflip_years,subdivisions_improved,fdr_q_below_0.10,placebo_p
+forecast_both,0.0066,-0.04,0.0497,0.3898,15,1,0.0099
+forecast_ocean,-0.0165,-0.0583,0.0248,0.7753,10,0,0.1881
+forecast_rainfall,0.0257,-0.0018,0.0573,0.0559,18,0,0.0099
+perfect_ocean,0.0458,0.0121,0.0801,0.0089,25,1,

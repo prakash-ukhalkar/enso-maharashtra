@@ -1,0 +1,4 @@
+check,r
+forecast Nino 3.4 (Jul-Sep) vs observed ONI (Jul-Sep),0.8332264671634935
+forecast IOD index vs observed IOD index (Jun-Sep),0.6463654451822521
+"median forecast-vs-observed Jun-Sep rainfall correlation, subdivisions",0.22539472126482607

@@ -1,0 +1,57 @@
+scenario,selection,estimator,bias,rmse
+null_35,best,plain,0.0945,0.1104
+null_35,top 3,plain,0.0742,0.0918
+null_35,best,DL shrinkage,0.001,0.0415
+null_35,top 3,DL shrinkage,0.002,0.0412
+null_35,best,two-group EB,0.0061,0.0482
+null_35,top 3,two-group EB,0.0051,0.0461
+null_35,best,order-statistic correction,-0.0152,0.0591
+null_35,top 3,order-statistic correction,-0.0112,0.053
+null_25,best,plain,0.1064,0.1257
+null_25,top 3,plain,0.083,0.1038
+null_25,best,DL shrinkage,0.0042,0.0505
+null_25,top 3,DL shrinkage,0.0046,0.049
+null_25,best,two-group EB,0.0094,0.0584
+null_25,top 3,two-group EB,0.0077,0.0546
+null_25,best,order-statistic correction,-0.0033,0.067
+null_25,top 3,order-statistic correction,-0.0024,0.0598
+null_15,best,plain,0.1354,0.1614
+null_15,top 3,plain,0.109,0.1371
+null_15,best,DL shrinkage,0.0062,0.0679
+null_15,top 3,DL shrinkage,0.0086,0.0675
+null_15,best,two-group EB,0.0097,0.0753
+null_15,top 3,two-group EB,0.0108,0.0736
+null_15,best,order-statistic correction,0.0257,0.0916
+null_15,top 3,order-statistic correction,0.0236,0.0842
+sparse_5pct,best,plain,0.1001,0.1199
+sparse_5pct,top 3,plain,0.0775,0.0996
+sparse_5pct,best,DL shrinkage,-0.013,0.0558
+sparse_5pct,top 3,DL shrinkage,-0.007,0.053
+sparse_5pct,best,two-group EB,-0.0049,0.0608
+sparse_5pct,top 3,two-group EB,-0.0025,0.0561
+sparse_5pct,best,order-statistic correction,-0.0096,0.0667
+sparse_5pct,top 3,order-statistic correction,-0.0079,0.0607
+sparse_10pct,best,plain,0.0989,0.1314
+sparse_10pct,top 3,plain,0.0754,0.1083
+sparse_10pct,best,DL shrinkage,-0.038,0.0822
+sparse_10pct,top 3,DL shrinkage,-0.024,0.0713
+sparse_10pct,best,two-group EB,-0.0204,0.0878
+sparse_10pct,top 3,two-group EB,-0.0141,0.0762
+sparse_10pct,best,order-statistic correction,-0.0108,0.0873
+sparse_10pct,top 3,order-statistic correction,-0.01,0.0763
+sparse_20pct,best,plain,0.0923,0.1469
+sparse_20pct,top 3,plain,0.0633,0.1229
+sparse_20pct,best,DL shrinkage,-0.1082,0.1461
+sparse_20pct,top 3,DL shrinkage,-0.0788,0.1276
+sparse_20pct,best,two-group EB,-0.0665,0.1445
+sparse_20pct,top 3,two-group EB,-0.0564,0.1275
+sparse_20pct,best,order-statistic correction,-0.0174,0.1156
+sparse_20pct,top 3,order-statistic correction,-0.0221,0.1059
+broad_weak_3pct,best,plain,0.1262,0.1469
+broad_weak_3pct,top 3,plain,0.0963,0.1214
+broad_weak_3pct,best,DL shrinkage,-0.0062,0.0546
+broad_weak_3pct,top 3,DL shrinkage,-0.0072,0.0565
+broad_weak_3pct,best,two-group EB,0.0093,0.0653
+broad_weak_3pct,top 3,two-group EB,0.0047,0.0637
+broad_weak_3pct,best,order-statistic correction,0.0165,0.077
+broad_weak_3pct,top 3,order-statistic correction,0.0109,0.0714
