@@ -35,6 +35,10 @@ Details are in [reports/final_report.md](reports/final_report.md).
 | 14 | [All-India predictability](notebooks/14_all_india_predictability.ipynb) | Is the ocean-information gain specific to Maharashtra? |
 | 15 | [All-India forecasts](notebooks/15_all_india_forecasts.ipynb) | Do real seasonal forecasts add skill across India? |
 | 16 | [Simulation study](notebooks/16_simulation_study.ipynb) | Chance rates, power and winner's curse for subdivision-level skill claims |
+| 17 | [Multi-system forecasts](notebooks/17_multi_system_forecasts.ipynb) | Do several forecast systems give the same answer? |
+| 18 | [Training-length check](notebooks/18_training_length_check.ipynb) | Does a short training record explain the missing gain? |
+| 19 | [Exploratory designs](notebooks/19_exploratory_designs.ipynb) | Two ways of letting forecasts use the long observed record |
+| 20 | [Dry spells and onset](notebooks/20_dry_spells_and_onset.ipynb) | Are within-season risks more foreseeable than the seasonal total? |
 
 ## Structure
 
