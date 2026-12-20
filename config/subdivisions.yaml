@@ -1,0 +1,344 @@
+# Subdivisions as groups of states and districts (2011 district names).
+# 'remainder_of': districts of that state not listed under another subdivision.
+Lakshadweep:
+  region: South Peninsula
+  states:
+  - Lakshadweep
+  districts: {}
+Andaman & Nicobar Islands:
+  region: South Peninsula
+  states:
+  - Andaman & Nicobar Island
+  districts: {}
+Coastal Andhra Pradesh:
+  region: South Peninsula
+  states: []
+  districts:
+    Puducherry:
+    - Yanam
+  remainder_of:
+  - Andhra Pradesh
+Arunachal Pradesh:
+  region: East And North East India
+  states:
+  - Arunanchal Pradesh
+  districts: {}
+Assam & Meghalaya:
+  region: East And North East India
+  states:
+  - Assam
+  - Meghalaya
+  districts: {}
+Bihar:
+  region: East And North East India
+  states:
+  - Bihar
+  districts: {}
+Konkan & Goa:
+  region: Central India
+  states:
+  - Goa
+  districts:
+    Maharashtra:
+    - Mumbai
+    - Mumbai Suburban
+    - Raigarh
+    - Ratnagiri
+    - Sindhudurg
+    - Thane
+Saurashtra & Kutch:
+  region: Central India
+  states: []
+  districts:
+    Gujarat:
+    - Amreli
+    - Bhavnagar
+    - Jamnagar
+    - Junagadh
+    - Kachchh
+    - Porbandar
+    - Rajkot
+    - Surendranagar
+    Daman & Diu:
+    - Diu
+Haryana, Chandigarh & Delhi:
+  region: North West India
+  states:
+  - Haryana
+  - Chandigarh
+  - NCT of Delhi
+  districts: {}
+Himachal Pradesh:
+  region: North West India
+  states:
+  - Himachal Pradesh
+  districts: {}
+Jammu & Kashmir:
+  region: North West India
+  states:
+  - Jammu & Kashmir
+  districts: {}
+South Interior Karnataka:
+  region: South Peninsula
+  states: []
+  districts: {}
+  remainder_of:
+  - Karnataka
+Kerala:
+  region: South Peninsula
+  states:
+  - Kerala
+  districts:
+    Puducherry:
+    - Mahe
+West Madhya Pradesh:
+  region: Central India
+  states: []
+  districts: {}
+  remainder_of:
+  - Madhya Pradesh
+Madhya Maharashtra:
+  region: Central India
+  states: []
+  districts:
+    Maharashtra:
+    - Ahmadnagar
+    - Dhule
+    - Jalgaon
+    - Kolhapur
+    - Nandurbar
+    - Nashik
+    - Pune
+    - Sangli
+    - Satara
+    - Solapur
+Naga-Mani-Mizo-Tripura:
+  region: East And North East India
+  states:
+  - Nagaland
+  - Manipur
+  - Mizoram
+  - Tripura
+  districts: {}
+Odisha:
+  region: Central India
+  states:
+  - Odisha
+  districts: {}
+Punjab:
+  region: North West India
+  states:
+  - Punjab
+  districts: {}
+West Rajasthan:
+  region: North West India
+  states: []
+  districts:
+    Rajasthan:
+    - Barmer
+    - Bikaner
+    - Churu
+    - Ganganagar
+    - Hanumangarh
+    - Jaisalmer
+    - Jalor
+    - Jodhpur
+    - Nagaur
+    - Pali
+East Uttar Pradesh:
+  region: North West India
+  states: []
+  districts:
+    Uttar Pradesh:
+    - Allahabad
+    - Ambedkar Nagar
+    - Azamgarh
+    - Bahraich
+    - Ballia
+    - Balrampur
+    - Banda
+    - Bara Banki
+    - Basti
+    - Chandauli
+    - Chitrakoot
+    - Deoria
+    - Faizabad
+    - Fatehpur
+    - Ghazipur
+    - Gonda
+    - Gorakhpur
+    - Hardoi
+    - Jaunpur
+    - Kannauj
+    - Kanpur Dehat
+    - Kanpur Nagar
+    - Kaushambi
+    - Kheri
+    - Kushinagar
+    - Lucknow
+    - Maharajganj
+    - Mau
+    - Mirzapur
+    - Pratapgarh
+    - Rae Bareli
+    - Sant Kabir Nagar
+    - Sant Ravi Das Nagar(bhadohi)
+    - Shrawasti
+    - Siddharth Nagar
+    - Sitapur
+    - Sonbhadra
+    - Sultanpur
+    - Unnao
+    - Varanasi
+Gangetic West Bengal:
+  region: East And North East India
+  states: []
+  districts: {}
+  remainder_of:
+  - West Bengal
+Sub-Himalayan West Bengal & Sikkim:
+  region: East And North East India
+  states:
+  - Sikkim
+  districts:
+    West Bengal:
+    - Dakshin Dinajpur
+    - Darjiling
+    - Jalpaiguri
+    - Koch Bihar
+    - Maldah
+    - Uttar Dinajpur
+Jharkhand:
+  region: East And North East India
+  states:
+  - Jharkhand
+  districts: {}
+Uttarakhand:
+  region: North West India
+  states:
+  - Uttarakhand
+  districts: {}
+East Rajasthan:
+  region: North West India
+  states: []
+  districts: {}
+  remainder_of:
+  - Rajasthan
+Gujarat Region:
+  region: Central India
+  states:
+  - Dadara & Nagar Havelli
+  districts: {}
+  remainder_of:
+  - Gujarat
+  - Daman & Diu
+West Uttar Pradesh:
+  region: North West India
+  states: []
+  districts: {}
+  remainder_of:
+  - Uttar Pradesh
+Telangana:
+  region: South Peninsula
+  states: []
+  districts:
+    Andhra Pradesh:
+    - Adilabad
+    - Hyderabad
+    - Karimnagar
+    - Khammam
+    - Mahbubnagar
+    - Medak
+    - Nalgonda
+    - Nizamabad
+    - Rangareddy
+    - Warangal
+Rayalaseema:
+  region: South Peninsula
+  states: []
+  districts:
+    Andhra Pradesh:
+    - Anantapur
+    - Chittoor
+    - Kurnool
+    - Y.s.r.
+Chhattisgarh:
+  region: Central India
+  states:
+  - Chhattisgarh
+  districts: {}
+East Madhya Pradesh:
+  region: Central India
+  states: []
+  districts:
+    Madhya Pradesh:
+    - Anuppur
+    - Balaghat
+    - Chhatarpur
+    - Chhindwara
+    - Damoh
+    - Dindori
+    - Jabalpur
+    - Katni
+    - Mandla
+    - Narsimhapur
+    - Panna
+    - Rewa
+    - Sagar
+    - Satna
+    - Seoni
+    - Shahdol
+    - Sidhi
+    - Singrauli
+    - Tikamgarh
+    - Umaria
+Coastal Karnataka:
+  region: South Peninsula
+  states: []
+  districts:
+    Karnataka:
+    - Dakshina Kannada
+    - Udupi
+    - Uttara Kannada
+North Interior Karnataka:
+  region: South Peninsula
+  states: []
+  districts:
+    Karnataka:
+    - Bagalkot
+    - Belgaum
+    - Bidar
+    - Bijapur
+    - Dharwad
+    - Gadag
+    - Gulbarga
+    - Haveri
+    - Koppal
+    - Raichur
+    - Yadgir
+Vidarbha:
+  region: Central India
+  states: []
+  districts: {}
+  remainder_of:
+  - Maharashtra
+Marathwada:
+  region: Central India
+  states: []
+  districts:
+    Maharashtra:
+    - Aurangabad
+    - Bid
+    - Hingoli
+    - Jalna
+    - Latur
+    - Nanded
+    - Osmanabad
+    - Parbhani
+Tamil Nadu & Puducherry:
+  region: South Peninsula
+  states:
+  - Tamil Nadu
+  districts: {}
+  remainder_of:
+  - Puducherry
