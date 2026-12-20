@@ -1,29 +1,29 @@
 scenario,selection,kappa,coverage
-null_35,best,1.0,0.942
-null_35,best,0.85,0.898
-null_35,top 3,1.0,0.949
-null_35,top 3,0.85,0.921
-null_25,best,1.0,0.946
-null_25,best,0.85,0.918
-null_25,top 3,1.0,0.958
-null_25,top 3,0.85,0.937
-null_15,best,1.0,0.958
-null_15,best,0.85,0.926
-null_15,top 3,1.0,0.973
-null_15,top 3,0.85,0.947
-sparse_5pct,best,1.0,0.96
-sparse_5pct,best,0.85,0.93
-sparse_5pct,top 3,1.0,0.971
-sparse_5pct,top 3,0.85,0.948
-sparse_10pct,best,1.0,0.936
-sparse_10pct,best,0.85,0.91
-sparse_10pct,top 3,1.0,0.951
-sparse_10pct,top 3,0.85,0.919
+null_35,best,1.0,0.938
+null_35,best,0.85,0.9
+null_35,top 3,1.0,0.951
+null_35,top 3,0.85,0.925
+null_25,best,1.0,0.952
+null_25,best,0.85,0.926
+null_25,top 3,1.0,0.959
+null_25,top 3,0.85,0.939
+null_15,best,1.0,0.968
+null_15,best,0.85,0.928
+null_15,top 3,1.0,0.967
+null_15,top 3,0.85,0.943
+sparse_5pct,best,1.0,0.946
+sparse_5pct,best,0.85,0.926
+sparse_5pct,top 3,1.0,0.962
+sparse_5pct,top 3,0.85,0.94
+sparse_10pct,best,1.0,0.944
+sparse_10pct,best,0.85,0.908
+sparse_10pct,top 3,1.0,0.957
+sparse_10pct,top 3,0.85,0.926
 sparse_20pct,best,1.0,0.962
 sparse_20pct,best,0.85,0.926
-sparse_20pct,top 3,1.0,0.953
-sparse_20pct,top 3,0.85,0.91
-broad_weak_3pct,best,1.0,0.984
-broad_weak_3pct,best,0.85,0.968
-broad_weak_3pct,top 3,1.0,0.986
-broad_weak_3pct,top 3,0.85,0.969
+sparse_20pct,top 3,1.0,0.945
+sparse_20pct,top 3,0.85,0.912
+broad_weak_3pct,best,1.0,0.97
+broad_weak_3pct,best,0.85,0.948
+broad_weak_3pct,top 3,1.0,0.979
+broad_weak_3pct,top 3,0.85,0.96

@@ -1,7 +1,7 @@
 subdivision,p_value,plain_gain,corrected_gain,ci90_low,ci90_high,interval_excludes_zero
-Marathwada,0.039,0.198,0.088,-0.058,0.235,False
-Uttarakhand,0.036,0.17,0.089,-0.04,0.218,False
-North Interior Karnataka,0.049,0.12,0.054,-0.044,0.152,False
-Telangana,0.104,0.096,0.04,-0.063,0.144,False
-Rayalaseema,0.09,0.075,0.027,-0.049,0.104,False
-Tamil Nadu & Puducherry,0.052,0.05,0.009,-0.034,0.052,False
+Marathwada,0.041,0.194,0.084,-0.061,0.229,False
+Uttarakhand,0.036,0.169,0.088,-0.04,0.217,False
+North Interior Karnataka,0.049,0.12,0.054,-0.043,0.152,False
+Telangana,0.104,0.097,0.041,-0.063,0.144,False
+Rayalaseema,0.09,0.073,0.026,-0.049,0.1,False
+Tamil Nadu & Puducherry,0.067,0.047,0.006,-0.038,0.051,False

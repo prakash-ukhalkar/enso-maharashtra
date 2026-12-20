@@ -1,6 +1,6 @@
 ,real data,null: mean,null: share of runs as extreme
-subdivisions with p<0.05,3,0.402,0.03
-best subdivision gain,0.1979245380265861,0.075,0.006
-best subdivision p,0.03874031492126968,0.136,0.17
-any BH rejection,False,0.024,
-pooled year-level p,0.46188452886778303,,
+subdivisions with p<0.05,3,0.36,0.022
+best subdivision gain,0.19413388040204413,0.073,0.004
+best subdivision p,0.04123969007748063,0.146,0.154
+any BH rejection,False,0.012,
+pooled year-level p,0.4733816545863534,,
